@@ -1,0 +1,72 @@
+.shoe-section {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+}
+
+.shoe-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content:center;
+  /* gap: 30px; */
+  width: 100%;
+}
+
+/* .product-card {
+  width: 30%;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(#d1cfce, #f6f6f6);
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  text-align: center;
+} */
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card {
+  width: 28%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(#d1cfce, #f6f6f6, #d1cfce);
+  align-items: center;
+  text-decoration: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-img {
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.product-details {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.product-details h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+  margin: 5px 0;
+}
+.product-card p {
+  font-size: 16px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  color: grey;
+}
+
+

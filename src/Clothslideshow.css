@@ -1,0 +1,89 @@
+.cloth-slider-wrap {
+  width: 95%;
+  margin: 0 auto;
+  /* background-color: white; */
+  padding: 50px;
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.cloth-item {
+  width: 30%;
+  height: 400px;
+  background: linear-gradient(#d1cfce, #f6f6f6, #d1cfce);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  color:black;
+  box-shadow: 3px 4px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.cloth-slider {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  transition: transform 0.5s ease-in-out;
+  gap: 50px;
+}
+
+.cloth-image {
+  width: 80%;
+  height: 90%;
+}
+
+.cloth-name {
+  font-size: 16px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  color: grey;
+}
+
+.cloth-item:hover {
+  transform: scale(1.05);
+}
+
+.cloth-item.focus {
+  transform: scale(1.15);
+  z-index: 2;
+}
+
+.cloth-btn {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  color: black;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 5;
+}
+
+.cloth-btn.left {
+  left: 10px;
+}
+
+.cloth-btn.right {
+  right: 10px;
+}
+
+.cloth-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex-direction: column;
+  padding: 7% 0 3% 0;
+}
+
+.cloth-title p {
+  font-size: 30px;
+  font-weight: 500;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

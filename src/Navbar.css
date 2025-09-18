@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  display: none;
+  transition: all 0.3s ease-in-out;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar.scrolled {
+  display: flex;
+  background-color: white;
+  box-shadow:1px 1px 0 grey;
+  height: 80px;
+}
+
+.nav-logo {
+ font-size: 30px;
+  font-family: 'Playfair Display', serif;
+  font-weight:800;
+  color: black;
+}
